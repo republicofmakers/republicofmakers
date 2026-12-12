@@ -25,11 +25,12 @@ I am all about **electronics and embedded systems**, I focus on **transforming i
 <div align="center">
 
 
-## 🧭 Project Archive
+## 🧭 Hobby Projects
 
 [Project Archive](https://github.com/republicofmakers/Project-Archive)
 
 ---
+
 
 📫 **Contact:** [LinkedIn](https://www.linkedin.com/in/ceyhun-pempeci-48a60127a/) | [Website](https://republicofmakers.com/)
 
